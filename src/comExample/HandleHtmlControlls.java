@@ -6,7 +6,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.By;
 
 public class HandleHtmlControlls {
-
+  
 	public static void main(String[] args) throws InterruptedException {   
 		// TODO Auto-generated method stub
 		System.setProperty("webdriver.chrome.driver", "./Resources/chromedriver.exe");
